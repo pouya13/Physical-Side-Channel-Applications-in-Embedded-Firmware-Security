@@ -1,4 +1,4 @@
-# SoK-Physical-Side-Channel-Applications-in-Embedded-Firmware-Security
+# Physical-Side-Channel-Applications-in-Embedded-Firmware-Security
 
 To run the codes, please follow these steps:
 1. Extract the data files [here](./Data/).
