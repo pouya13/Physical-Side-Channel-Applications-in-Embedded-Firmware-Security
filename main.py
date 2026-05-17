@@ -1,8 +1,3 @@
-#!/usr/bin/env python3
-"""Run a selected experiment script from one of the test folders."""
-
-from __future__ import annotations
-
 import argparse
 import os
 import runpy
@@ -24,7 +19,6 @@ FOLDER_ALIASES = {
 
 
 def discover_tests(folder: str) -> list[str]:
-    """Return available test module names in a test folder."""
     folder_path = ROOT_DIR / folder
     return sorted(path.stem for path in folder_path.glob("test_*.py") if path.is_file())
 
@@ -77,7 +71,7 @@ def choose_from_menu(title: str, options: list[str]) -> str:
         if answer in options:
             return answer
 
-        print("That choice was not found. Try again.")
+        print("That choice was not found. Please try again.")
 
 
 def resolve_selection(folder: str | None, test_name: str | None) -> Path:
