@@ -3,6 +3,13 @@
 To run the codes, please follow these steps:
 1. Extract the data files [here](./Data/).
 2. Extract the data files inside the [Data](./Data) directory.
-3. Run the `main.py` inside each folder by passing the correspodning referebce number from Table 5. (e.g., `python main.py 67`)
-4. If you want to change the validation dataset, you have to change the last parameter to the `load_data` function in the main file.
+3. Run the `main.py` by passing the correspodning referebce from Table 5: `python3 main.py cross_device test_\<reference\>`. For example:
 
+    ```bash
+    python3 main.py cross_device test_van2022side
+    ```
+
+4. Available tests can be listed with:
+    ```bash
+    python main.py --list
+    ```
